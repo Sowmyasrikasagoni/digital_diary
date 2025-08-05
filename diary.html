@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Diary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Write Your Diary</h2>
+    <p><a href="entries.html">View Previous Entries</a></p>
+
+    <div class="settings">
+      <label>Background: <input type="color" id="bgColor"></label>
+      <label>Text Color: <input type="color" id="textColor"></label>
+      <label>Font Size:
+        <select id="fontSize">
+          <option value="14px">Small</option>
+          <option value="16px" selected>Medium</option>
+          <option value="20px">Large</option>
+          <option value="24px">Extra Large</option>
+        </select>
+      </label>
+      <button id="savePrefs">Save Preferences</button>
+    </div>
+
+    <textarea id="diaryEntry" placeholder="Start writing your day..."></textarea><br>
+    <button id="saveEntry">Save Entry</button>
+  </div>
+
+  <script src="dairy.js"></script>
+</body>
+</html>
